@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-06T16:25:02.262513+00:00",
+  "lastAttemptAt": "2026-12-06T22:57:54.886625+00:00",
   "lastSuccessfulCheckAt": "2026-12-06T16:25:02.262513+00:00",
   "outcome": "partial",
-  "confirmedEditions": 5,
+  "confirmedEditions": 0,
   "recentRuns": [
+    {
+      "at": "2026-12-06T22:57:54.886625+00:00",
+      "mode": "monthly",
+      "confirmedEditions": 0,
+      "calls": 12
+    },
     {
       "at": "2026-12-06T16:25:02.262513+00:00",
       "mode": "weekly",
@@ -54,7 +60,7 @@
       "calls": 2
     }
   ],
-  "lastMode": "weekly",
+  "lastMode": "monthly",
   "checkedSeries": [
     "cvpr",
     "icml",
@@ -83,20 +89,20 @@
   ],
   "pendingReviewCount": 8,
   "usage": {
-    "calls": 31,
-    "inputTokens": 132578,
-    "outputTokens": 8362,
-    "reservedTokenBudget": 819744,
+    "calls": 12,
+    "inputTokens": 28705,
+    "outputTokens": 1367,
+    "reservedTokenBudget": 205966,
     "requestedModel": "deepseek-flash",
     "returnedModel": "deepseek-flash",
-    "reportedUsageCalls": 31,
-    "cacheHitTokens": 118400,
+    "reportedUsageCalls": 12,
+    "cacheHitTokens": 4608,
     "cacheBreakdownComplete": true,
     "estimatedCost": {
       "available": true,
       "currency": "CNY",
-      "minimum": 0.049994,
-      "maximum": 0.099988,
+      "minimum": 0.02965716,
+      "maximum": 0.05931432,
       "priceCheckedAt": "2026-12-05",
       "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "usageComplete": true,
@@ -104,16 +110,37 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47672881316",
-  "deferredMonthlySeries": [],
+  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47713232100",
+  "deferredMonthlySeries": [
+    "3dv",
+    "aaai",
+    "acl",
+    "corl",
+    "cvpr",
+    "eccv",
+    "emnlp",
+    "hri",
+    "iccv",
+    "iclr",
+    "icml",
+    "icra",
+    "ijcai",
+    "iros",
+    "mlsys",
+    "mm",
+    "naacl",
+    "neurips",
+    "rlc",
+    "rss"
+  ],
   "coverage": {
     "requested": 24,
-    "processed": 24,
-    "reconfirmed": 5,
-    "reviewRequired": 4,
+    "processed": 0,
+    "reconfirmed": 0,
+    "reviewRequired": 0,
     "budgetDeferred": 0,
-    "failed": 15,
-    "allAttempted": true,
+    "failed": 0,
+    "allAttempted": false,
     "allVerified": false
   }
 }
