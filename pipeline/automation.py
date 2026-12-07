@@ -355,9 +355,9 @@ def coverage(selected,checks):
             'allAttempted':set(selected)==set(rows),'allVerified':bool(selected) and counts['reconfirmed']==len(selected)}
 
 def budget_limits(mode,full_scan=False):
-    if full_scan or mode in ('daily','near','weekly'):return (48,2000000)
+    if full_scan or mode in ('daily','near','weekly'):return (64,3000000)
     if mode=='trial':return (4,240000)
-    return (12,240000)
+    return (96,4000000)
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--mode',choices=['daily','near','weekly','monthly','trial'],default='daily')

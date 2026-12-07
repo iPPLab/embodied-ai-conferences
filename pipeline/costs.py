@@ -2,7 +2,7 @@
 from urllib.parse import urlsplit
 
 PRICE_SOURCE='https://api-docs.deepseek.com/zh-cn/quick_start/pricing/'
-PRICE_CHECKED='2026-12-05'
+PRICE_CHECKED='2026-12-07'
 # CNY per million tokens: cache hit, cache miss, output. No paid search tools used.
 FLASH={'offPeak':(0.02,1.0,4.0),'peak':(0.04,2.0,8.0)}
 
@@ -46,7 +46,9 @@ def record(root,report,total_series):
         if entry['connectivityProbe']:costs.append(entry['connectivityProbe'].get('estimatedCost',{}))
         if all(c.get('available') for c in costs):
             entry['totalEstimatedCost']={'currency':'CNY','minimum':round(sum(c['minimum'] for c in costs),8),'maximum':round(sum(c['maximum'] for c in costs),8),'usageComplete':all(c['usageComplete'] for c in costs),'includesProbe':bool(entry['connectivityProbe'])}
-        ledger['runs']=[entry,*[e for e in ledger['runs'] if e['at']!=entry['at']]][:60]
+        if 'budgetChargedCny' in r['usage']:
+            entry['budgetChargedCny']=round(r['usage']['budgetChargedCny']+(entry['connectivityProbe'] or {}).get('budgetChargedCny',0),8)
+        ledger['runs']=[entry,*[e for e in ledger['runs'] if e['at']!=entry['at']]][:500]
         if entry['allConferencesRequested'] and r['mode']=='daily' and ledger.get('nextFullQuery') is None:
             ledger['nextFullQuery']=entry
     write(target,ledger)

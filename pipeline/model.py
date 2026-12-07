@@ -14,7 +14,7 @@ class NoRedirect(HTTPRedirectHandler):
         raise ModelError('API redirects are not permitted')
 
 class Client:
-    def __init__(self, *, max_calls=12, max_tokens=120000, opener=None):
+    def __init__(self, *, max_calls=12, max_tokens=120000, opener=None, max_cost=None):
         self.key=os.environ.get('DEEPSEEK_API_KEY','').strip()
         if not self.key: raise ModelError('DEEPSEEK_API_KEY is not configured')
         self.base=os.environ.get('DEEPSEEK_BASE_URL','https://api.deepseek.com').rstrip('/')
@@ -22,6 +22,9 @@ class Client:
         if u.scheme!='https' or not u.hostname or u.username or u.password or u.query or u.fragment:
             raise ModelError('API base URL must be HTTPS without credentials or query parameters')
         self.model=os.environ.get('DEEPSEEK_MODEL','deepseek-flash')
+        from .budget import allowance
+        self.max_cost=allowance() if max_cost is None else max_cost
+        self.budget_charged=0.0
         self.max_calls=max_calls; self.max_tokens=max_tokens; self.calls=0; self.reserved=0
         self.input_tokens=0; self.output_tokens=0; self.returned_model=None; self.reported_calls=0; self.cache_hit=0; self.cache_complete=True
         ctx=ssl.create_default_context()
@@ -34,12 +37,17 @@ class Client:
         reserve=len((instructions+content).encode())+output_tokens+256
         if self.calls>=self.max_calls or self.reserved+reserve>self.max_tokens:
             raise BudgetExceeded('Per-run API budget reached; remaining work retained for next run')
+        if self.model!='deepseek-flash' or urlsplit(self.base).hostname!='api.deepseek.com':
+            raise BudgetExceeded('Verified model pricing required for automatic spending')
+        money=((reserve-output_tokens)*2+output_tokens*8)/1_000_000
+        if self.budget_charged+money>self.max_cost:
+            raise BudgetExceeded('Rolling CNY budget reached; remaining work retained')
         payload={'model':self.model,'messages':[{'role':'system','content':instructions},
             {'role':'user','content':content}], 'response_format':{'type':'json_object'},
             'thinking':{'type':'disabled'},'max_tokens':output_tokens,'stream':False}
         request=Request(self.base+'/chat/completions',data=json.dumps(payload).encode(),
             headers={'Authorization':'Bearer '+self.key,'Content-Type':'application/json'},method='POST')
-        self.calls+=1; self.reserved+=reserve
+        self.calls+=1; self.reserved+=reserve; self.budget_charged+=money
         try:
             with self.opener.open(request,timeout=90) as response:
                 raw=response.read(2*1024*1024+1)
@@ -52,6 +60,10 @@ class Client:
             raise ModelError('API network, TLS, timeout or JSON response error') from None
         usage=result.get('usage',{})
         if 'prompt_tokens' in usage and 'completion_tokens' in usage:self.reported_calls+=1
+        if 'prompt_tokens' in usage and 'completion_tokens' in usage:
+            hit=usage.get('prompt_cache_hit_tokens',usage.get('prompt_tokens_details',{}).get('cached_tokens',0))
+            actual=(hit*0.04+(usage['prompt_tokens']-hit)*2+usage['completion_tokens']*8)/1_000_000
+            self.budget_charged+=actual-money
         cached=usage.get('prompt_cache_hit_tokens',usage.get('prompt_tokens_details',{}).get('cached_tokens'))
         if cached is None:self.cache_complete=False
         else:self.cache_hit+=cached
@@ -70,6 +82,8 @@ class Client:
         value={'calls':self.calls,'inputTokens':self.input_tokens,'outputTokens':self.output_tokens,
                 'reservedTokenBudget':self.reserved,'requestedModel':self.model,'returnedModel':self.returned_model,'reportedUsageCalls':self.reported_calls,
                 'cacheHitTokens':self.cache_hit,'cacheBreakdownComplete':self.cache_complete}
+        value['budgetChargedCny']=round(self.budget_charged,8)
+        value['budgetLimitCny']=self.max_cost
         value['estimatedCost']=estimate(value,official=urlsplit(self.base).hostname=='api.deepseek.com')
         return value
 

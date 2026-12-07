@@ -47,11 +47,10 @@ The extractor sees bounded page text and must provide literal quotations. This i
 conservative validation gate, not proof that a model cannot misinterpret a webpage.
 Cached successful extractions are reused for unchanged pages; failed extraction is retried
 on later runs. Monthly work deferred by the budget is retained in the cache and resumed
-by subsequent daily checks, without marking it complete. Date runs (daily/near/weekly) allow 48 calls and a conservative 2,000,000-token reservation;
-monthly statistics runs allow 12 calls / 240,000 reserved tokens; two-conference trial
+by subsequent daily checks, without marking it complete. Date runs (daily/near/weekly) allow 64 calls and a conservative 3,000,000-token reservation;
+monthly statistics runs allow 96 calls / 4,000,000 reserved tokens; two-conference trial
 rounds allow 4 calls / 240,000 reserved tokens;
-the connectivity probe has its own 2,000-token cap. These are execution limits, not a
-monthly currency budget. Search/tool charges are not enabled by this implementation.
+the connectivity probe has its own 2,000-token cap. These execution limits are also subject to a rolling currency guard. Search/tool charges are not enabled by this implementation.
 
 ### Five-minute trial
 
@@ -86,10 +85,10 @@ usage are excluded and make the estimate incomplete. No automatic exchange-rate 
 ### Explicit full scan
 
 A short-lived config mode `full` runs one fresh daily-scope scan of every registered
-conference, bypassing extraction cache. It has a separate 48-call / 2,000,000 reserved
+conference, bypassing extraction cache. It has a separate 64-call / 3,000,000 reserved
 UTF-8-byte-token budget, allowing one extraction and at most one repair per conference.
 Regular date-check budgets now use the same full-coverage ceiling, while reusing valid
-unchanged-source extraction caches. Monthly research budgets remain smaller and resume
+unchanged-source extraction caches. Monthly research budgets now allow 96 calls and resume
 on later daily runs after dates have been processed. This test covers submission dates/rules;
 monthly statistics work is not mixed into its measured cost. Coverage reports separate
 attempted conferences, reconfirmed facts, review candidates, source/extraction failures
@@ -157,3 +156,17 @@ ends incomplete. If the Actions cache is unavailable, daily checks recover the m
 backlog from the committed automation status. Monthly coverage counts research work
 separately from verified submission dates. Pages deployment retries once after a failure;
 a second failure remains visible in Actions.
+
+### Spending target
+
+The target is CNY 0.40/day averaged over a rolling seven-day window (CNY 2.80),
+with CNY 0.80 per invocation. Before each model request, the client reserves a
+conservative uncached-input and maximum-output cost using official peak prices;
+reported usage releases the unused reservation. Failed calls without usage keep
+that reservation. Probes are included in the ledger. Low remaining allowance
+pauses scheduled claims without consuming their retry attempts. Dates retain
+priority over monthly backlog; pending work resumes on subsequent eligible runs.
+The ledger retains 500 runs. This is an estimate for this repository, not an
+account billing cap: external key use, price changes, or runner termination before
+recording usage are outside its accounting. Unknown provider/model prices block
+automatic spending. No new paid run is triggered by changing these limits.

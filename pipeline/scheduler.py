@@ -44,7 +44,10 @@ def prepare(root=Path('.'),now=None):
                 if task['attempts']>=2:task['status']='exhausted'
                 else:due.append(mode)
         state['tasks'][mode]=task
-    selected=next((mode for mode in MODES if mode in due),None)
+    from .budget import allowance
+    available=allowance(root,now)
+    state['budget']={'rollingDays':7,'limitCny':2.8,'perRunLimitCny':0.8,'availableCny':available}
+    selected=next((mode for mode in MODES if mode in due),None) if available>=0.06 else None
     if selected:
         state['tasks'][selected].update(status='running',startedAt=now.isoformat(),attempts=state['tasks'][selected]['attempts']+1,runUrl=state['runUrl'])
     state['pendingModes']=[m for m in MODES if state['tasks'][m]['status'] not in ('completed','covered')]
