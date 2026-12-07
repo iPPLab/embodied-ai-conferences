@@ -116,6 +116,24 @@ class AutomationTests(unittest.TestCase):
    report=run('daily',series_ids=['cvpr'],model=FakeClient({'editions':[self.row]}),fetcher=lambda *a,**k:copy.deepcopy(self.page),root=root,now=NOW+timedelta(days=1))
    self.assertEqual(refresh.call_args.kwargs['monthly'],True)
   self.assertEqual(report['deferredMonthlySeries'],[])
+ def test_monthly_coverage_counts_research_and_budget_deferral(self):
+  root=self.root()
+  def deferred(root,r,report,*args,**kwargs):
+   report['checks'].append({'id':r['id'],'kind':'statistics','outcome':'budget-deferred'})
+   return False
+  with patch('pipeline.automation.refresh_research',side_effect=deferred):
+   report=run('monthly',series_ids=['cvpr'],model=FakeClient({}),root=root,now=NOW)
+  self.assertEqual(report['coverage']['processed'],1)
+  self.assertTrue(report['coverage']['allAttempted'])
+  self.assertEqual(report['coverage']['budgetDeferred'],1)
+  self.assertFalse(report['coverage']['allVerified'])
+ def test_daily_recovers_monthly_backlog_without_actions_cache(self):
+  root=self.root()
+  (root/'data/automation-status.json').write_text(json.dumps({'deferredMonthlySeries':['cvpr']}))
+  with patch('pipeline.automation.refresh_research',return_value=True) as refresh:
+   report=run('daily',series_ids=['cvpr'],model=FakeClient({'editions':[self.row]}),fetcher=lambda *a,**k:copy.deepcopy(self.page),root=root,now=NOW)
+  refresh.assert_called_once()
+  self.assertEqual(report['deferredMonthlySeries'],[])
  def test_statistics_require_literal_counts(self):
   page={'id':'1','url':'https://cvpr.thecvf.com/','text':'CVPR 2025 received 100 submissions and accepted 25 papers.'}
   row={'year':2025,'submitted':100,'accepted':25,'rate':None,'proofs':[{'source':'1','quote':page['text']}]}

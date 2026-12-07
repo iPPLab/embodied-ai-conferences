@@ -151,3 +151,9 @@ disabled except during an explicitly requested test.
 This recovers missed jobs when GitHub delivers a later heartbeat. It does not create an
 independent clock: if GitHub stops delivering all events, an external scheduler or manual
 workflow dispatch is required. No independent external scheduler is configured.
+
+Recovery safeguards: extraction caches are saved explicitly even when a bounded check
+ends incomplete. If the Actions cache is unavailable, daily checks recover the monthly
+backlog from the committed automation status. Monthly coverage counts research work
+separately from verified submission dates. Pages deployment retries once after a failure;
+a second failure remains visible in Actions.

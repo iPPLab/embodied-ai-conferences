@@ -57,7 +57,7 @@ jobs:
           git add data/scheduler-status.json
           git commit -m 'Record scheduler heartbeat and bounded task claim'
           git push origin HEAD:main
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         if: steps.plan.outputs.enabled == 'true'
         with:
           path: work/automation-cache.json
@@ -120,6 +120,12 @@ jobs:
             data/scheduler-status.json
           if-no-files-found: warn
           retention-days: 30
+      - name: Save resumable progress even after incomplete checks
+        if: always() && steps.plan.outputs.enabled == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: work/automation-cache.json
+          key: official-refresh-v1-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Validate before publication
         if: steps.plan.outputs.enabled == 'true'
         run: |
@@ -154,7 +160,7 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -169,6 +175,13 @@ jobs:
           path: dist
           name: github-pages-${{ github.run_attempt }}
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Retry failed Pages deployment once
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}

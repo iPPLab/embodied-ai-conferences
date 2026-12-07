@@ -1,7 +1,7 @@
 {
-  "purpose": "Catch-up verification completed; periodic heartbeat remains active",
+  "purpose": "One bounded catch-up to verify interrupted-run recovery fixes",
   "mode": "catchup",
-  "enabled": false,
-  "expiresAt": "2026-12-06T07:42:15.905917+00:00",
+  "enabled": true,
+  "expiresAt": "2026-12-07T03:35:34.191207+00:00",
   "rounds": 1
 }

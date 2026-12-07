@@ -204,7 +204,7 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
     report={'startedAt':stamp(now),'mode':mode,'checks':[],'candidates':[],'discovery':[],
             'runUrl':os.environ.get('AUTOMATION_RUN_URL'),'fullScan':full_scan,
             'publicationPolicy':'review-changes; automatically reconfirm identical verified facts only'}
-    monthly_pending=set(cache.get('_monthlyPending',[]))
+    monthly_pending=set(cache.get('_monthlyPending',previous.get('deferredMonthlySeries',[])))
     ids=set(series_ids or [])
     if ids-set(r['id'] for r in registry):raise ValueError('Unknown conference ID')
     selected=[r for r in registry if not ids or r['id'] in ids]
@@ -220,6 +220,7 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
         if mode=='monthly':
             complete=refresh_research(root,r,report,cache,model,fetcher,now,monthly=True)
             if complete:monthly_pending.discard(sid)
+            report['checks'].append({'id':sid,'outcome':'research-complete' if complete else 'research-incomplete'})
             if mode=='monthly':
                 if complete:cache[sid+':'+mode]={'completedAt':stamp(now)}
                 continue
@@ -269,6 +270,12 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
         validate(catalog,before);write(root/'data/catalog.json',catalog)
     any_failed=any_failed or any(c['outcome'] in ('fetch-failed','model-or-evidence-failed','source-needs-review') for c in report['checks'])
     report['coverage']=coverage(report['selectedSeries'],report['checks'])
+    if mode=='monthly':
+        rows={c['id']:c['outcome'] for c in report['checks'] if c['outcome'] in ('research-complete','research-incomplete')}
+        deferred={c['id'] for c in report['checks'] if c['outcome']=='budget-deferred'}
+        report['coverage'].update(processed=len(rows),allAttempted=set(rows)==set(report['selectedSeries']),
+            budgetDeferred=len(deferred),failed=sum(v=='research-incomplete' and k not in deferred for k,v in rows.items()),
+            reviewRequired=len({c['id'] for c in report['candidates']}),researchCompleted=sum(v=='research-complete' for v in rows.values()))
     report.update(finishedAt=stamp(now_utc()),confirmedEditions=confirmed,usage=model.usage() if model else {'calls':0})
     cache['_monthlyPending']=sorted(monthly_pending)
     report['deferredMonthlySeries']=sorted(monthly_pending)
