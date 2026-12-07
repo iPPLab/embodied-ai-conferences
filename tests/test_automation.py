@@ -130,6 +130,8 @@ class AutomationTests(unittest.TestCase):
  def test_daily_recovers_monthly_backlog_without_actions_cache(self):
   root=self.root()
   (root/'data/automation-status.json').write_text(json.dumps({'deferredMonthlySeries':['cvpr']}))
+  (root/'work').mkdir()
+  (root/'work/automation-cache.json').write_text(json.dumps({'_monthlyPending':[]}))
   with patch('pipeline.automation.refresh_research',return_value=True) as refresh:
    report=run('daily',series_ids=['cvpr'],model=FakeClient({'editions':[self.row]}),fetcher=lambda *a,**k:copy.deepcopy(self.page),root=root,now=NOW)
   refresh.assert_called_once()

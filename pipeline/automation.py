@@ -204,7 +204,7 @@ def run(mode, *, series_ids=None, model=None, fetcher=fetch, now=None, root=Path
     report={'startedAt':stamp(now),'mode':mode,'checks':[],'candidates':[],'discovery':[],
             'runUrl':os.environ.get('AUTOMATION_RUN_URL'),'fullScan':full_scan,
             'publicationPolicy':'review-changes; automatically reconfirm identical verified facts only'}
-    monthly_pending=set(cache.get('_monthlyPending',previous.get('deferredMonthlySeries',[])))
+    monthly_pending=set(previous.get('deferredMonthlySeries',cache.get('_monthlyPending',[])))
     ids=set(series_ids or [])
     if ids-set(r['id'] for r in registry):raise ValueError('Unknown conference ID')
     selected=[r for r in registry if not ids or r['id'] in ids]
