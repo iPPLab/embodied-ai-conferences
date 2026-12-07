@@ -43,11 +43,11 @@
     },
     "monthly": {
       "slot": "2026-12-01T04:47:00+00:00",
-      "attempts": 1,
-      "status": "retry",
+      "attempts": 2,
+      "status": "running",
       "nextDueAt": "2027-01-01T04:47:00+00:00",
-      "startedAt": "2026-12-06T22:57:52.130123+00:00",
-      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47713232100",
+      "startedAt": "2026-12-07T04:18:37.182197+00:00",
+      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47748319248",
       "completedAt": "2026-12-06T22:59:03.861634+00:00",
       "coverage": {
         "requested": 24,
@@ -64,14 +64,20 @@
     "near": {
       "slot": "2026-12-06T20:17:00+00:00",
       "attempts": 0,
-      "status": "pending",
-      "nextDueAt": "2026-12-07T08:17:00+00:00"
+      "status": "covered",
+      "nextDueAt": "2026-12-07T08:17:00+00:00",
+      "completedAt": "2026-12-07T03:17:48.942169+00:00"
     }
   },
-  "lastHeartbeatAt": "2026-12-07T03:16:35.580553+00:00",
-  "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47741229291",
+  "lastHeartbeatAt": "2026-12-07T04:18:37.182197+00:00",
+  "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47748319248",
   "pendingModes": [
-    "monthly",
-    "near"
-  ]
+    "monthly"
+  ],
+  "budget": {
+    "rollingDays": 7,
+    "limitCny": 2.8,
+    "perRunLimitCny": 0.8,
+    "availableCny": 0.799
+  }
 }
