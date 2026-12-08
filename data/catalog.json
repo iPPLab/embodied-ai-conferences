@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "revision": 8,
-  "updatedAt": "2026-12-07T03:16:38.196113+00:00",
-  "lastRunAt": "2026-12-07T03:16:38.196113+00:00",
+  "revision": 9,
+  "updatedAt": "2026-12-08T05:28:12.201961+00:00",
+  "lastRunAt": "2026-12-08T05:28:12.201961+00:00",
   "series": [
     {
       "id": "cvpr",
@@ -16,7 +16,7 @@
           "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-07",
+          "checked": "2026-12-08",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -71,7 +71,7 @@
           "note": "",
           "evidenceEn": "The official CFP was rechecked: enrollment and paper dates match the stored record. Clock times remain unspecified; day precision is retained.",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-07T03:16:38.196113+00:00",
+          "lastAutoCheckedAt": "2026-12-08T05:28:12.201961+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -242,7 +242,7 @@
           "source": "https://iclr.cc/Conferences/2027/CallForPapers",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-07",
+          "checked": "2026-12-08",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -282,7 +282,7 @@
           "note": "",
           "evidenceEn": "The CFP gives abstract and paper dates in AoE without an explicit clock time in the retrieved table; dates remain day precision.",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-07T03:16:38.196113+00:00",
+          "lastAutoCheckedAt": "2026-12-08T05:28:12.201961+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -797,7 +797,7 @@
           "source": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-07",
+          "checked": "2026-12-08",
           "entryKey": "paper",
           "paperAudience": "all",
           "zone": "UTC",
@@ -827,7 +827,7 @@
           "note": "",
           "evidenceEn": "The IEEE RAS calendar lists March 1 as the paper deadline, without a clock time or time zone. The linked event returned no text; the calendar remains the source.",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-07T03:16:38.196113+00:00",
+          "lastAutoCheckedAt": "2026-12-08T05:28:12.201961+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1251,7 +1251,7 @@
           "source": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-07",
+          "checked": "2026-12-08",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -1291,7 +1291,7 @@
           "evidenceEn": "The main track requires an abstract before the paper. The call specifies end-of-day AoE; day precision is retained. Account registration and other tracks are excluded.",
           "note": "",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-07T03:16:38.196113+00:00",
+          "lastAutoCheckedAt": "2026-12-08T05:28:12.201961+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1686,7 +1686,7 @@
           "source": "https://sigir2027.org/pages/submit-full.html",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-07",
+          "checked": "2026-12-08",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -1726,7 +1726,7 @@
           "evidenceEn": "Full Papers require a prior abstract. The date table specifies AoE but no clock time was obtained, so no precise countdown is shown.",
           "note": "",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-07T03:16:38.196113+00:00",
+          "lastAutoCheckedAt": "2026-12-08T05:28:12.201961+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1754,6 +1754,54 @@
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-08T05:28:12.201961+00:00",
+      "kind": "automated-source-check",
+      "summary": "自动核查已保存的官方日期；变更项待复核。",
+      "summaryEn": "Automatically rechecked stored official dates; changes await review.",
+      "checks": [
+        {
+          "id": "cvpr",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "4809f83f63db8c0c4e83bd817f2895bda7b10d6467ecf82eca2c77356f16c4f4"
+        },
+        {
+          "id": "iclr",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "a0edaba662119f87f9c7c0686e0e4ef5708b9228624d4cf2b8704982ff60c3df"
+        },
+        {
+          "id": "iros",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "9d3d735b0e5a99c3d24335d7bc42d6ca42f5de5a80dcdf0be8d144b85155d93a"
+        },
+        {
+          "id": "aamas",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "09d0d4abf962dd169f674b008b50ffad1f6a5d105db7a025463b7b38329eee1a"
+        },
+        {
+          "id": "sigir",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "53c70ead41b5f4de849f603e71f9d1b7cbbf95486fa33a3a2b092c9c57621fb6"
+        }
+      ]
+    },
     {
       "at": "2026-12-07T03:16:38.196113+00:00",
       "kind": "automated-source-check",
