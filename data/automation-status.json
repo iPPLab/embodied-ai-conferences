@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-14T01:58:17.670084+00:00",
-  "lastSuccessfulCheckAt": "2026-12-14T01:58:17.670084+00:00",
+  "lastAttemptAt": "2026-12-14T17:31:22.946330+00:00",
+  "lastSuccessfulCheckAt": "2026-12-14T17:31:22.946330+00:00",
   "outcome": "partial",
-  "confirmedEditions": 5,
+  "confirmedEditions": 6,
   "recentRuns": [
+    {
+      "at": "2026-12-14T17:31:22.946330+00:00",
+      "mode": "daily",
+      "confirmedEditions": 6,
+      "calls": 39
+    },
     {
       "at": "2026-12-14T01:58:17.670084+00:00",
       "mode": "weekly",
@@ -70,15 +76,9 @@
       "mode": "daily",
       "confirmedEditions": 5,
       "calls": 46
-    },
-    {
-      "at": "2026-12-07T16:23:55.865875+00:00",
-      "mode": "near",
-      "confirmedEditions": 0,
-      "calls": 0
     }
   ],
-  "lastMode": "weekly",
+  "lastMode": "daily",
   "checkedSeries": [
     "cvpr",
     "icml",
@@ -105,24 +105,24 @@
     "3dv",
     "sigir"
   ],
-  "pendingReviewCount": 9,
+  "pendingReviewCount": 16,
   "usage": {
-    "calls": 29,
-    "inputTokens": 127166,
-    "outputTokens": 8021,
-    "reservedTokenBudget": 782000,
+    "calls": 39,
+    "inputTokens": 163508,
+    "outputTokens": 9968,
+    "reservedTokenBudget": 1002027,
     "requestedModel": "deepseek-flash",
     "returnedModel": "deepseek-flash",
-    "reportedUsageCalls": 29,
-    "cacheHitTokens": 65024,
+    "reportedUsageCalls": 39,
+    "cacheHitTokens": 68480,
     "cacheBreakdownComplete": true,
-    "budgetChargedCny": 0.19105296,
+    "budgetChargedCny": 0.2725392,
     "budgetLimitCny": 0.799,
     "estimatedCost": {
       "available": true,
       "currency": "CNY",
-      "minimum": 0.09552648,
-      "maximum": 0.19105296,
+      "minimum": 0.1362696,
+      "maximum": 0.2725392,
       "priceCheckedAt": "2026-12-07",
       "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "usageComplete": true,
@@ -130,7 +130,7 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/49195198778",
+  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/49348694678",
   "deferredMonthlySeries": [
     "aaai",
     "acl",
@@ -149,10 +149,10 @@
   "coverage": {
     "requested": 24,
     "processed": 24,
-    "reconfirmed": 5,
+    "reconfirmed": 6,
     "reviewRequired": 5,
     "budgetDeferred": 0,
-    "failed": 14,
+    "failed": 13,
     "allAttempted": true,
     "allVerified": false
   }
