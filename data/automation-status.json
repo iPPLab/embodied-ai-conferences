@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-14T17:31:22.946330+00:00",
-  "lastSuccessfulCheckAt": "2026-12-14T17:31:22.946330+00:00",
+  "lastAttemptAt": "2026-12-15T13:29:59.322262+00:00",
+  "lastSuccessfulCheckAt": "2026-12-15T13:29:59.322262+00:00",
   "outcome": "partial",
-  "confirmedEditions": 6,
+  "confirmedEditions": 8,
   "recentRuns": [
+    {
+      "at": "2026-12-15T13:29:59.322262+00:00",
+      "mode": "daily",
+      "confirmedEditions": 8,
+      "calls": 35
+    },
     {
       "at": "2026-12-14T17:31:22.946330+00:00",
       "mode": "daily",
@@ -70,12 +76,6 @@
       "mode": "near",
       "confirmedEditions": 0,
       "calls": 0
-    },
-    {
-      "at": "2026-12-08T05:28:12.201961+00:00",
-      "mode": "daily",
-      "confirmedEditions": 5,
-      "calls": 46
     }
   ],
   "lastMode": "daily",
@@ -105,24 +105,24 @@
     "3dv",
     "sigir"
   ],
-  "pendingReviewCount": 16,
+  "pendingReviewCount": 18,
   "usage": {
-    "calls": 39,
-    "inputTokens": 163508,
-    "outputTokens": 9968,
-    "reservedTokenBudget": 1002027,
+    "calls": 35,
+    "inputTokens": 151687,
+    "outputTokens": 9615,
+    "reservedTokenBudget": 923231,
     "requestedModel": "deepseek-flash",
     "returnedModel": "deepseek-flash",
-    "reportedUsageCalls": 39,
-    "cacheHitTokens": 68480,
+    "reportedUsageCalls": 35,
+    "cacheHitTokens": 88704,
     "cacheBreakdownComplete": true,
-    "budgetChargedCny": 0.2725392,
+    "budgetChargedCny": 0.20643416,
     "budgetLimitCny": 0.799,
     "estimatedCost": {
       "available": true,
       "currency": "CNY",
-      "minimum": 0.1362696,
-      "maximum": 0.2725392,
+      "minimum": 0.10321708,
+      "maximum": 0.20643416,
       "priceCheckedAt": "2026-12-07",
       "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "usageComplete": true,
@@ -130,7 +130,7 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/49348694678",
+  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/49551427041",
   "deferredMonthlySeries": [
     "aaai",
     "acl",
@@ -149,10 +149,10 @@
   "coverage": {
     "requested": 24,
     "processed": 24,
-    "reconfirmed": 6,
-    "reviewRequired": 5,
+    "reconfirmed": 8,
+    "reviewRequired": 6,
     "budgetDeferred": 0,
-    "failed": 13,
+    "failed": 10,
     "allAttempted": true,
     "allVerified": false
   }
