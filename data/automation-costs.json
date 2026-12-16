@@ -2,6 +2,83 @@
   "schemaVersion": 1,
   "runs": [
     {
+      "at": "2026-12-16T06:48:21.440495+00:00",
+      "mode": "daily",
+      "seriesCount": 24,
+      "allConferencesRequested": true,
+      "incompleteChecks": 18,
+      "fullAnalysisComplete": false,
+      "confirmedEditions": 8,
+      "coverage": {
+        "requested": 24,
+        "processed": 24,
+        "reconfirmed": 8,
+        "reviewRequired": 5,
+        "budgetDeferred": 0,
+        "failed": 11,
+        "allAttempted": true,
+        "allVerified": false
+      },
+      "usage": {
+        "calls": 34,
+        "inputTokens": 139195,
+        "outputTokens": 9079,
+        "reservedTokenBudget": 862335,
+        "requestedModel": "deepseek-flash",
+        "returnedModel": "deepseek-flash",
+        "reportedUsageCalls": 34,
+        "cacheHitTokens": 76160,
+        "cacheBreakdownComplete": true,
+        "budgetChargedCny": 0.2017484,
+        "budgetLimitCny": 0.799,
+        "estimatedCost": {
+          "available": true,
+          "currency": "CNY",
+          "minimum": 0.1008742,
+          "maximum": 0.2017484,
+          "priceCheckedAt": "2026-12-07",
+          "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+          "usageComplete": true,
+          "basis": "Reported token usage, official peak/off-peak price range; not account billing. Failed requests without usage are excluded.",
+          "cacheBreakdownComplete": true
+        }
+      },
+      "connectivityProbe": {
+        "connectivity": "passed",
+        "calls": 1,
+        "inputTokens": 44,
+        "outputTokens": 5,
+        "reservedTokenBudget": 370,
+        "requestedModel": "deepseek-flash",
+        "returnedModel": "deepseek-flash",
+        "reportedUsageCalls": 1,
+        "cacheHitTokens": 0,
+        "cacheBreakdownComplete": true,
+        "budgetChargedCny": 0.000128,
+        "budgetLimitCny": 0.799,
+        "estimatedCost": {
+          "available": true,
+          "currency": "CNY",
+          "minimum": 6.4e-05,
+          "maximum": 0.000128,
+          "priceCheckedAt": "2026-12-07",
+          "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+          "usageComplete": true,
+          "basis": "Reported token usage, official peak/off-peak price range; not account billing. Failed requests without usage are excluded.",
+          "cacheBreakdownComplete": true
+        }
+      },
+      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/49738033186",
+      "totalEstimatedCost": {
+        "currency": "CNY",
+        "minimum": 0.1009382,
+        "maximum": 0.2018764,
+        "usageComplete": true,
+        "includesProbe": true
+      },
+      "budgetChargedCny": 0.2018764
+    },
+    {
       "at": "2026-12-15T13:29:59.322262+00:00",
       "mode": "daily",
       "seriesCount": 24,
