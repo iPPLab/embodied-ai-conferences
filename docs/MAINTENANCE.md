@@ -142,6 +142,12 @@ and the existing per-mode model budgets remain in effect. An idle heartbeat make
 request. Claim and completion records include the run URL; the website highlights overdue
 tasks and stale heartbeats. A failed execution still publishes its scheduling status.
 
+Both the initial claim and the verified results use the same Git push retry policy.
+For temporary connection failures and retryable HTTP errors, the runner retries the
+same commit after 15, 30, and 60 seconds. It does not repeat the model calls.
+Authentication failures, branch conflicts, and unrecognized errors stop immediately.
+After the last failed attempt, the step fails. The workflow never force-pushes.
+
 Use the workflow's manual `catchup` mode to drain the next due task. Normal manual daily
 or selected-conference runs remain available and do not settle scheduled receipts.
 `AUTO_UPDATE_ENABLED=false` pauses scheduled heartbeats. One-time push trials remain
