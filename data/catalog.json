@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "revision": 31,
-  "updatedAt": "2026-12-20T12:54:12.551864+00:00",
-  "lastRunAt": "2026-12-20T12:54:12.551864+00:00",
+  "revision": 32,
+  "updatedAt": "2026-12-20T17:48:12.197114+00:00",
+  "lastRunAt": "2026-12-20T17:48:12.197114+00:00",
   "series": [
     {
       "id": "cvpr",
@@ -1070,7 +1070,7 @@
           },
           "commitment": "2026-12-23T23:59:00-12:00",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-20T12:54:12.551864+00:00",
+          "lastAutoCheckedAt": "2026-12-20T17:48:12.197114+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1789,6 +1789,22 @@
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-20T17:48:12.197114+00:00",
+      "kind": "automated-source-check",
+      "summary": "自动核查已保存的官方日期；变更项待复核。",
+      "summaryEn": "Automatically rechecked stored official dates; changes await review.",
+      "checks": [
+        {
+          "id": "naacl",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "c1db43469d49bc792f577e3b1593a52becf15fd380341f6dcc1f125ae3b4dade"
+        }
+      ]
+    },
     {
       "at": "2026-12-20T12:54:12.551864+00:00",
       "kind": "automated-source-check",
