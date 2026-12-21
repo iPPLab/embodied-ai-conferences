@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-21T16:18:31.645792+00:00",
-  "lastSuccessfulCheckAt": "2026-12-21T16:18:31.645792+00:00",
+  "lastAttemptAt": "2026-12-21T23:16:32.607848+00:00",
+  "lastSuccessfulCheckAt": "2026-12-21T23:16:32.607848+00:00",
   "outcome": "reconfirmed",
   "confirmedEditions": 1,
   "recentRuns": [
+    {
+      "at": "2026-12-21T23:16:32.607848+00:00",
+      "mode": "near",
+      "confirmedEditions": 1,
+      "calls": 0
+    },
     {
       "at": "2026-12-21T16:18:31.645792+00:00",
       "mode": "near",
@@ -70,12 +76,6 @@
       "mode": "near",
       "confirmedEditions": 1,
       "calls": 0
-    },
-    {
-      "at": "2026-12-18T15:23:05.769558+00:00",
-      "mode": "near",
-      "confirmedEditions": 1,
-      "calls": 0
     }
   ],
   "lastMode": "near",
@@ -107,7 +107,7 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/50844247590",
+  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/50923220625",
   "deferredMonthlySeries": [
     "aaai",
     "acl",
