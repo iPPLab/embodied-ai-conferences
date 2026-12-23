@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "revision": 40,
-  "updatedAt": "2026-12-22T23:34:54.546199+00:00",
-  "lastRunAt": "2026-12-22T23:34:54.546199+00:00",
+  "revision": 41,
+  "updatedAt": "2026-12-23T03:40:35.459697+00:00",
+  "lastRunAt": "2026-12-23T03:40:35.459697+00:00",
   "series": [
     {
       "id": "cvpr",
@@ -16,7 +16,7 @@
           "source": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -33,6 +33,16 @@
             },
             {
               "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "rules",
+              "quote": "Paper Enrollment Deadline* Nov 10, 2026 AOE Submission Deadline* Nov 16, 2026 AOE"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+              "field": "rules",
+              "quote": "* Date is fixed, no extension will be given AOE = Anywhere On Earth"
+            },
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
               "field": "abstract",
               "quote": "Paper Enrollment Deadline* Nov 10, 2026 AOE"
             },
@@ -42,31 +52,16 @@
               "quote": "Submission Deadline* Nov 16, 2026 AOE"
             },
             {
-              "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-              "field": "paper",
-              "quote": "Submission Deadline Nov 16 '26 (Anywhere on Earth)"
-            },
-            {
               "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
               "field": "timezone",
               "quote": "The submission deadline is November 16th, 2026 Anywhere on Earth (UTC-12)"
-            },
-            {
-              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
-              "field": "rules",
-              "quote": "* Date is fixed, no extension will be given AOE = Anywhere On Earth"
-            },
-            {
-              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
-              "field": "rules",
-              "quote": "Paper Enrollment Deadline* Nov 10, 2026 AOE Submission Deadline* Nov 16, 2026 AOE"
             }
           ],
           "evidence": "重新读取官方 CFP，注册与全文日期与已保存记录一致；未明确截止钟点，继续保留日期精度。",
           "note": "",
           "evidenceEn": "The official CFP was rechecked: enrollment and paper dates match the stored record. Clock times remain unspecified; day precision is retained.",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T03:58:41.396322+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -245,7 +240,7 @@
           "source": "https://iclr.cc/Conferences/2027/CallForPapers",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -279,13 +274,18 @@
               "url": "https://iclr.cc/Conferences/2027/CallForPapers",
               "field": "timezone",
               "quote": "The planned dates are as follows (all times are UTC-12h, aka “Anywhere on Earth”):"
+            },
+            {
+              "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+              "field": "rules",
+              "quote": "Abstract deadline Sep 18, 2026 AOE Paper deadline Sep 25, 2026 AOE"
             }
           ],
           "evidence": "官方 CFP 公布摘要与全文日期及 AoE，但所读取日期表未列具体钟点，因此保留日期精度。",
           "note": "",
           "evidenceEn": "The CFP gives abstract and paper dates in AoE without an explicit clock time in the retrieved table; dates remain day precision.",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T03:58:41.396322+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -323,7 +323,7 @@
           "source": "https://aaai.org/conference/aaai/aaai-27/",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -368,7 +368,7 @@
           "note": "",
           "evidenceEn": "Main Technical Track abstract and paper deadlines are verified and past. Camera-ready and other tracks are not new main-track opportunities.",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T03:58:41.396322+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -808,7 +808,7 @@
           "source": "https://www.ieee-ras.org/events/category/important-dates/deadlines/list/",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "paper",
           "paperAudience": "all",
           "zone": "UTC",
@@ -838,7 +838,7 @@
           "note": "",
           "evidenceEn": "The IEEE RAS calendar lists March 1 as the paper deadline, without a clock time or time zone. The linked event returned no text; the calendar remains the source.",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T03:58:41.396322+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1024,7 +1024,7 @@
           "source": "https://2027.naacl.org/calls/main_conference_papers/",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "paper",
           "paperAudience": "all",
           "zone": "Etc/GMT+12",
@@ -1070,7 +1070,7 @@
           },
           "commitment": "2026-12-23T23:59:00-12:00",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T23:34:54.546199+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1283,7 +1283,7 @@
           "source": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -1323,7 +1323,7 @@
           "evidenceEn": "The main track requires an abstract before the paper. The call specifies end-of-day AoE; day precision is retained. Account registration and other tracks are excluded.",
           "note": "",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T03:58:41.396322+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1492,7 +1492,7 @@
           "source": "https://humanrobotinteraction.org/2027/full-papers/",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -1532,7 +1532,7 @@
           "evidenceEn": "Full Papers require an abstract first. Late Breaking Reports, demos and camera-ready deadlines are separate from first full-paper submissions.",
           "note": "",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T03:58:41.396322+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1721,7 +1721,7 @@
           "source": "https://sigir2027.org/pages/submit-full.html",
           "announcement": "cfp",
           "verification": "verified",
-          "checked": "2026-12-22",
+          "checked": "2026-12-23",
           "entryKey": "abstract",
           "paperAudience": "registered",
           "zone": "Etc/GMT+12",
@@ -1761,7 +1761,7 @@
           "evidenceEn": "Full Papers require a prior abstract. The date table specifies AoE but no clock time was obtained, so no precise countdown is shown.",
           "note": "",
           "lastManualChecked": "2026-12-05",
-          "lastAutoCheckedAt": "2026-12-22T03:58:41.396322+00:00",
+          "lastAutoCheckedAt": "2026-12-23T03:40:35.459697+00:00",
           "verificationMethod": "automated-source-check"
         }
       ],
@@ -1789,6 +1789,78 @@
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-23T03:40:35.459697+00:00",
+      "kind": "automated-source-check",
+      "summary": "自动核查已保存的官方日期；变更项待复核。",
+      "summaryEn": "Automatically rechecked stored official dates; changes await review.",
+      "checks": [
+        {
+          "id": "cvpr",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "a2615d00e56c4980b2400ac665d7aacbc6e12269cec953e1cf6f609415439149"
+        },
+        {
+          "id": "iclr",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "e5b572b5ca372376af19bdd9a479d22281a5b27c6f654a7ed77206e0af6471cc"
+        },
+        {
+          "id": "aaai",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "75d4f300d171e3b728f6e8f03f091c6855edcf773513a313831e3f22ecf0daa2"
+        },
+        {
+          "id": "iros",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "068e1dbeb98ca1fa6c7e2aaec5a31f3f4bdf9615a36769bf6cbc40c1721422ed"
+        },
+        {
+          "id": "naacl",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "c1db43469d49bc792f577e3b1593a52becf15fd380341f6dcc1f125ae3b4dade"
+        },
+        {
+          "id": "aamas",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "312c527ee08463b3f07f867d9dec46b095ab618bbf2767742452061e3d35cba6"
+        },
+        {
+          "id": "hri",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "972712263e6933e676b506fc4a6e353fc9048b31157fce3a5ebcd1c419059c88"
+        },
+        {
+          "id": "sigir",
+          "outcome": "reconfirmed",
+          "years": [
+            2027
+          ],
+          "sourceHash": "466840a642123e6d913810831e5806cba34bd7e571d809fbe9729d23dd3c8456"
+        }
+      ]
+    },
     {
       "at": "2026-12-22T23:34:54.546199+00:00",
       "kind": "automated-source-check",
