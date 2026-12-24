@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-24T03:20:15.281640+00:00",
-  "lastSuccessfulCheckAt": "2026-12-24T03:20:15.281640+00:00",
-  "outcome": "partial",
-  "confirmedEditions": 7,
+  "lastAttemptAt": "2026-12-24T10:57:21.584864+00:00",
+  "lastSuccessfulCheckAt": "2026-12-24T10:57:21.584864+00:00",
+  "outcome": "reconfirmed",
+  "confirmedEditions": 1,
   "recentRuns": [
+    {
+      "at": "2026-12-24T10:57:21.584864+00:00",
+      "mode": "near",
+      "confirmedEditions": 1,
+      "calls": 0
+    },
     {
       "at": "2026-12-24T03:20:15.281640+00:00",
       "mode": "daily",
@@ -70,59 +76,30 @@
       "mode": "near",
       "confirmedEditions": 1,
       "calls": 0
-    },
-    {
-      "at": "2026-12-21T06:28:52.405187+00:00",
-      "mode": "daily",
-      "confirmedEditions": 8,
-      "calls": 30
     }
   ],
-  "lastMode": "daily",
+  "lastMode": "near",
   "checkedSeries": [
-    "cvpr",
-    "icml",
-    "neurips",
-    "iclr",
-    "aaai",
-    "iccv",
-    "mm",
-    "rss",
-    "ijcai",
-    "corl",
-    "icra",
-    "iros",
-    "eccv",
-    "acl",
-    "naacl",
-    "emnlp",
-    "colm",
-    "aamas",
-    "rlc",
-    "mlsys",
-    "hri",
-    "siggraph",
-    "3dv",
-    "sigir"
+    "naacl"
   ],
-  "pendingReviewCount": 14,
+  "pendingReviewCount": 0,
   "usage": {
-    "calls": 42,
-    "inputTokens": 119875,
-    "outputTokens": 8547,
-    "reservedTokenBudget": 805941,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "reservedTokenBudget": 0,
     "requestedModel": "deepseek-flash",
-    "returnedModel": "deepseek-flash",
-    "reportedUsageCalls": 42,
-    "cacheHitTokens": 64000,
+    "returnedModel": null,
+    "reportedUsageCalls": 0,
+    "cacheHitTokens": 0,
     "cacheBreakdownComplete": true,
-    "budgetChargedCny": 0.182686,
+    "budgetChargedCny": 0.0,
     "budgetLimitCny": 0.799,
     "estimatedCost": {
       "available": true,
       "currency": "CNY",
-      "minimum": 0.091343,
-      "maximum": 0.182686,
+      "minimum": 0.0,
+      "maximum": 0.0,
       "priceCheckedAt": "2026-12-07",
       "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "usageComplete": true,
@@ -130,7 +107,7 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/51499342518",
+  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/51570357833",
   "deferredMonthlySeries": [
     "aaai",
     "acl",
@@ -145,13 +122,13 @@
     "neurips"
   ],
   "coverage": {
-    "requested": 24,
-    "processed": 24,
-    "reconfirmed": 7,
-    "reviewRequired": 6,
+    "requested": 1,
+    "processed": 1,
+    "reconfirmed": 1,
+    "reviewRequired": 0,
     "budgetDeferred": 0,
-    "failed": 11,
+    "failed": 0,
     "allAttempted": true,
-    "allVerified": false
+    "allVerified": true
   }
 }
