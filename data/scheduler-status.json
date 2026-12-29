@@ -63,14 +63,16 @@
       "reviewItems": 9
     },
     "near": {
-      "slot": "2026-12-28T20:17:00+00:00",
-      "attempts": 0,
-      "status": "pending",
-      "nextDueAt": "2026-12-29T08:17:00+00:00"
+      "slot": "2026-12-29T08:17:00+00:00",
+      "attempts": 1,
+      "status": "running",
+      "nextDueAt": "2026-12-29T14:17:00+00:00",
+      "startedAt": "2026-12-29T10:04:22.975541+00:00",
+      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/52497108496"
     }
   },
-  "lastHeartbeatAt": "2026-12-29T02:28:57.110702+00:00",
-  "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/52433352538",
+  "lastHeartbeatAt": "2026-12-29T10:04:22.975541+00:00",
+  "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/52497108496",
   "pendingModes": [
     "monthly",
     "near"
