@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-30T18:44:33.431511+00:00",
+  "lastAttemptAt": "2026-12-31T00:08:47.633180+00:00",
   "lastSuccessfulCheckAt": "2026-12-30T03:46:34.647387+00:00",
   "outcome": "failed",
   "confirmedEditions": 0,
   "recentRuns": [
+    {
+      "at": "2026-12-31T00:08:47.633180+00:00",
+      "mode": "near",
+      "confirmedEditions": 0,
+      "calls": 4
+    },
     {
       "at": "2026-12-30T18:44:33.431511+00:00",
       "mode": "near",
@@ -70,12 +76,6 @@
       "mode": "near",
       "confirmedEditions": 0,
       "calls": 0
-    },
-    {
-      "at": "2026-12-27T09:29:42.096829+00:00",
-      "mode": "weekly",
-      "confirmedEditions": 10,
-      "calls": 15
     }
   ],
   "lastMode": "near",
@@ -86,21 +86,21 @@
   "pendingReviewCount": 0,
   "usage": {
     "calls": 4,
-    "inputTokens": 16838,
-    "outputTokens": 1340,
-    "reservedTokenBudget": 104874,
+    "inputTokens": 16927,
+    "outputTokens": 1268,
+    "reservedTokenBudget": 105127,
     "requestedModel": "deepseek-flash",
     "returnedModel": "deepseek-flash",
     "reportedUsageCalls": 4,
-    "cacheHitTokens": 15744,
+    "cacheHitTokens": 8704,
     "cacheBreakdownComplete": true,
-    "budgetChargedCny": 0.01353776,
+    "budgetChargedCny": 0.02693816,
     "budgetLimitCny": 0.799,
     "estimatedCost": {
       "available": true,
       "currency": "CNY",
-      "minimum": 0.00676888,
-      "maximum": 0.01353776,
+      "minimum": 0.01346908,
+      "maximum": 0.02693816,
       "priceCheckedAt": "2026-12-07",
       "priceSource": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "usageComplete": true,
@@ -108,7 +108,7 @@
       "cacheBreakdownComplete": true
     }
   },
-  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/52815939850",
+  "reviewRun": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/52867853369",
   "deferredMonthlySeries": [
     "aaai",
     "acl",
