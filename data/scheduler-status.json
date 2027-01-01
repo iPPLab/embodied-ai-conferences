@@ -2,24 +2,12 @@
   "schemaVersion": 1,
   "tasks": {
     "daily": {
-      "slot": "2026-12-31T02:17:00+00:00",
+      "slot": "2027-01-01T02:17:00+00:00",
       "attempts": 1,
-      "status": "completed",
-      "nextDueAt": "2027-01-01T02:17:00+00:00",
-      "startedAt": "2026-12-31T06:31:13.764380+00:00",
-      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/52916308679",
-      "completedAt": "2026-12-31T06:32:29.529417+00:00",
-      "coverage": {
-        "requested": 24,
-        "processed": 24,
-        "reconfirmed": 7,
-        "reviewRequired": 6,
-        "budgetDeferred": 0,
-        "failed": 11,
-        "allAttempted": true,
-        "allVerified": false
-      },
-      "reviewItems": 14
+      "status": "running",
+      "nextDueAt": "2027-01-02T02:17:00+00:00",
+      "startedAt": "2027-01-01T09:50:50.129171+00:00",
+      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/53121709864"
     },
     "weekly": {
       "slot": "2026-12-27T03:37:00+00:00",
@@ -42,51 +30,24 @@
       "reviewItems": 10
     },
     "monthly": {
-      "slot": "2026-12-01T04:47:00+00:00",
-      "attempts": 2,
-      "status": "exhausted",
-      "nextDueAt": "2027-01-01T04:47:00+00:00",
-      "startedAt": "2026-12-07T04:18:37.182197+00:00",
-      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/47748319248",
-      "completedAt": "2026-12-07T04:19:55.776246+00:00",
-      "coverage": {
-        "requested": 24,
-        "processed": 24,
-        "reconfirmed": 0,
-        "reviewRequired": 6,
-        "budgetDeferred": 0,
-        "failed": 13,
-        "allAttempted": true,
-        "allVerified": false,
-        "researchCompleted": 11
-      },
-      "reviewItems": 9
+      "slot": "2027-01-01T04:47:00+00:00",
+      "attempts": 0,
+      "status": "pending",
+      "nextDueAt": "2027-02-01T04:47:00+00:00"
     },
     "near": {
-      "slot": "2026-12-31T20:17:00+00:00",
-      "attempts": 1,
-      "status": "completed",
-      "nextDueAt": "2027-01-01T08:17:00+00:00",
-      "startedAt": "2026-12-31T21:25:44.643692+00:00",
-      "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/53040831056",
-      "completedAt": "2026-12-31T21:25:52.065034+00:00",
-      "coverage": {
-        "requested": 2,
-        "processed": 2,
-        "reconfirmed": 0,
-        "reviewRequired": 0,
-        "budgetDeferred": 0,
-        "failed": 2,
-        "allAttempted": true,
-        "allVerified": false
-      },
-      "reviewItems": 0
+      "slot": "2027-01-01T08:17:00+00:00",
+      "attempts": 0,
+      "status": "pending",
+      "nextDueAt": "2027-01-01T14:17:00+00:00"
     }
   },
-  "lastHeartbeatAt": "2027-01-01T02:12:16.168040+00:00",
-  "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/53074139257",
+  "lastHeartbeatAt": "2027-01-01T09:50:50.129171+00:00",
+  "runUrl": "https://github.com/iPPLab/embodied-ai-conferences/actions/runs/53121709864",
   "pendingModes": [
-    "monthly"
+    "daily",
+    "monthly",
+    "near"
   ],
   "budget": {
     "rollingDays": 7,
